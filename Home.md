@@ -2,4 +2,6 @@ The Avro Keyboard is a blessing when it comes to type in Bangla. However, the bu
 
 It also contains the Bangla spelling of some commonly used English words. So, if you're not sure about the Bangla spelling of an English word, just type it in English (if the file contains the word, it'll give you the correct spelling).<br>
 
-<I>This work is a tribute to the creators and developers of the Avro Keyboard.</I> 
+***
+
+> <I>This work is a tribute to the creator and the developers of the Avro Keyboard.</I> 
